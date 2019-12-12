@@ -7,6 +7,7 @@ the Monom class is supported on Monom_Comperator , and checked by MonomTest.
 **MonomTest-** The class MonomTest is a test class for Monom.
 
 The way to build monom is with help of constructor.
+
 **public Monom(double a, int b) {}**
 a = coefficient
 b = power
