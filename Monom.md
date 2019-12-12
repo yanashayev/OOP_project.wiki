@@ -9,7 +9,9 @@ the Monom class is supported on Monom_Comperator , and checked by MonomTest.
 The way to build monom is with help of constructor.
 
 **public Monom(double a, int b) {}**
+
 a = coefficient
+
 b = power
 
 **Examples of monom:**
