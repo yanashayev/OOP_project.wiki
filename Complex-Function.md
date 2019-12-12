@@ -17,7 +17,7 @@ left - function that must be exist.
 right - maybe exist.
 operation - the operation between the left and right.
 
-Example for complex function-
+**Example for complex function-**
 
 Mul(2x,4x^2)
 Plus(Mul(2x,4x^2),4x)
