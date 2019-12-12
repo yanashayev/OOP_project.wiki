@@ -1,6 +1,5 @@
 **ComplexFunction-** This class ComplexFunction implements complex_function, and represent complex function with 2 functions and operation. y=g(f1(x), f2(x)).
 
-ComplexFunction implements complex_function.
 Complex Function is a intergration of functions all types.
 (monom, polynom, complex function..)
 complex function is two functions with operation between of them.
