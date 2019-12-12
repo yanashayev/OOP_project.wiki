@@ -12,6 +12,7 @@ theres some ways to build complex function.
 one of them:
 
 **public ComplexFunction(Operation op, function left, function right) {}**
+
 left - function that must be exist.
 right - maybe exist.
 operation - the operation between the left and right.
