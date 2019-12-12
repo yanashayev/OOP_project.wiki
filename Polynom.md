@@ -16,4 +16,4 @@ a = coefficient
 
 b = power
 
-Examples of polunom: 2x+1, 5x^7-2, x+1, 17x^7+5x^2-3x+1.
+**Examples of polynom:** 2x+1, 5x^7-2, x+1, 17x^7+5x^2-3x+1.
