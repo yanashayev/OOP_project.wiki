@@ -13,7 +13,7 @@ where both y and x are real numbers.
 **complex_function-** This interface represents a complex function of type y=g(f1(x), f2(x)), where both f1, f2 are functions (or complex functions),
 (y and x are real numbers and g is an operation: plus, mul, div, max, min, comp (f1(f2(x))).)
 
-**cont_function- ** The interface represents a continuance function.
+**cont_function-** The interface represents a continuance function.
 
 **ComplexFunction-** This class ComplexFunction implements complex_function, and represent complex function with 2 functions and operation.
 y=g(f1(x), f2(x)).
